@@ -18,15 +18,15 @@
 ## Projeto em destaque
 
 <p>
-<a href="https://github.com/ba-lison/.Start">
+<a href="https://github.com/ba-lison/Start">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ba-lison/.Start/main/assets/readme/capa-escuro.png">
-    <img src="https://raw.githubusercontent.com/ba-lison/.Start/main/assets/readme/capa-claro.png" alt=".Start: framework para o seu time de agentes de IA" width="720">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ba-lison/Start/main/assets/readme/capa-escuro.png">
+    <img src="https://raw.githubusercontent.com/ba-lison/Start/main/assets/readme/capa-claro.png" alt="Start: framework para o seu time de agentes de IA" width="720">
   </picture>
 </a>
 </p>
 
-Você pede um programa à IA, ela diz que está pronto e o botão abre a página errada. Com o [.Start](https://github.com/ba-lison/.Start), um agente constrói, outro testa e a mudança só entra na versão principal depois do seu sim. Feito para quem constrói software com IA sem saber programar.
+Você pede um programa à IA, ela diz que está pronto e o botão abre a página errada. Com o [Start](https://github.com/ba-lison/Start), um agente constrói, outro testa e a mudança só entra na versão principal depois do seu sim. Feito para quem constrói software com IA sem saber programar.
 
 ## Outros projetos
 
