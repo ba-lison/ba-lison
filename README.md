@@ -1,6 +1,8 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/capa-escuro.png">
-  <img src="assets/capa-claro.png" alt="Alison Cruz: produtos digitais, automações e plugins com IA. Desenho à mão de uma pessoa levando uma folha solta e outra, na escada, encaixando uma peça numa tela." width="1280">
+  <source media="(max-width: 599px) and (prefers-color-scheme: dark)" srcset="assets/readme/capa-celular-escuro.png">
+  <source media="(max-width: 599px)" srcset="assets/readme/capa-celular-claro.png">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/readme/capa-escuro.png">
+  <img src="assets/readme/capa-claro.png" alt="Alison Cruz · Produtos digitais e automações com IA. Uma pessoa entrega um esboço e outra monta uma tela a partir dele." width="1280">
 </picture>
 
 <h1 align="center">Alison Cruz</h1>
@@ -13,6 +15,12 @@
   <a href="mailto:alison@balison.com.br">E-mail</a>
 </p>
 
+<p align="center">
+  <a href="#projeto-em-destaque">Em destaque</a> &nbsp; / &nbsp;
+  <a href="#outros-projetos">Outros projetos</a> &nbsp; / &nbsp;
+  <a href="#como-trabalho">Como trabalho</a>
+</p>
+
 ---
 
 ## Projeto em destaque
@@ -20,13 +28,15 @@
 <p>
 <a href="https://github.com/ba-lison/Start">
   <picture>
+    <source media="(max-width: 599px) and (prefers-color-scheme: dark)" srcset="assets/readme/destaque-celular-escuro.png">
+    <source media="(max-width: 599px)" srcset="assets/readme/destaque-celular-claro.png">
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ba-lison/Start/main/assets/readme/capa-escuro.png">
     <img src="https://raw.githubusercontent.com/ba-lison/Start/main/assets/readme/capa-claro.png" alt="Start: framework para o seu time de agentes de IA" width="720">
   </picture>
 </a>
 </p>
 
-Você pede um programa à IA, ela diz que está pronto e o botão abre a página errada. Com o [Start](https://github.com/ba-lison/Start), um agente constrói, outro testa e a mudança só entra na versão principal depois do seu sim. Feito para quem constrói software com IA sem saber programar.
+Com o [Start](https://github.com/ba-lison/Start), você descreve o programa que quer criar. Um agente organiza o trabalho e escreve o código. Outro testa o resultado antes de a mudança entrar na versão principal.
 
 ## Outros projetos
 
@@ -63,10 +73,12 @@ Tem um processo assim para resolver? Escreva para [alison@balison.com.br](mailto
 ---
 
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/assinatura-escuro.svg">
-    <img src="assets/assinatura-claro.svg" alt="BALISON" width="280">
-  </picture>
+  <a href="https://github.com/ba-lison">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="assets/readme/assinatura-escuro.svg">
+      <img src="assets/readme/assinatura-claro.svg" alt="Alison · BALISON" width="110">
+    </picture>
+  </a>
+  <br>
+  <sub>Tecnologia com traço humano.</sub>
 </p>
-
-<p align="center"><sub>Tecnologia com traço humano.</sub></p>
